@@ -5,17 +5,17 @@ let
   archMap = {
     x86_64-linux = {
       suffix = "x64";
-      sha256 = "26fabb2187c3d027abd8d4b57495868516af0d5034bf3dc1b910708f303271f6";
+      sha256 = "cef0a0a8170513142dcd562d4dfff12600159f591c87b6c402f502b96ac9a6fc";
     };
     aarch64-linux = {
       suffix = "arm64";
-      sha256 = "91b97c7357fb9d6def9117156518fa7acfa320a5d7cdac3f56d2b9c68bd7944a";
+      sha256 = "ff86c322134efc94951da0e3b0e891633c90fa53bd3d28bacc93dff53a669977";
     };
   };
 
   arch = archMap.${pkgs.stdenv.hostPlatform.system};
   pname = "melia";
-  version = "1.1.438";
+  version = "1.1.439";
 
   src = pkgs.fetchurl {
     url = "https://github.com/buxjr311/melia-app/releases/download/v${version}/${pname}_${version}_${arch.suffix}.AppImage";
